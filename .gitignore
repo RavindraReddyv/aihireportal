@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+coverage/
+
+.env
+.env.local
+client/.env.local
+server/.env
+
+server/uploads/*
+!server/uploads/.gitkeep
+server/logs/*
+!server/logs/.gitkeep
